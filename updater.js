@@ -8,7 +8,7 @@ const { spawn } = require("node:child_process");
 
 const APP_VERSION = require("./package.json").version;
 const RELEASE_API_URL =
-    "https://api.github.com/repos/420-cloud/Endless-Nodejs/releases/latest";
+    "https://api.github.com/repos/420-cloud/Endless-Party-Tool/releases/latest";
 const RELEASE_ASSET_NAME = "EndlessAPI.exe";
 const MAX_ASSET_SIZE = 250 * 1024 * 1024;
 
