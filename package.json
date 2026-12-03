@@ -1,0 +1,28 @@
+{
+  "name": "endless-api",
+  "version": "1.0.1",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "build:exe": "npx --yes @yao-pkg/pkg app.js --targets node22-win-x64 --output dist/EndlessAPI.exe --compress Brotli",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "crypto": "^1.0.1",
+    "http": "^0.0.1-security",
+    "url": "^0.11.4"
+  },
+  "pkg": {
+    "assets": [
+      "package.json"
+    ]
+  },
+  "devDependencies": {
+    "@vercel/ncc": "^0.45.0"
+  }
+}
